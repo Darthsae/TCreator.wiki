@@ -132,3 +132,52 @@ The tile is a variable obtained from the `doTile.get()` method. Here's the corre
 ```python
 replaces['tile'] = "doTile.get()"
 ```
+## Tiles
+### SOLID
+The solid is a variable converted to a lowercase string obtained from some source (not specified in the code snippet). Here's the corresponding code snippet:
+
+```python
+replaces['<SOLID>'] = "str(solid.get()).lower()"
+```
+
+### MERGEDIRT
+The mergeDirt is a variable converted to a lowercase string obtained from some source (not specified in the code snippet). Here's the corresponding code snippet:
+
+```python
+replaces['<MERGEDIRT>'] = "str(mergeDirt.get()).lower()"
+```
+
+### BLOCKLIGHT
+The blockLight is a variable converted to a lowercase string obtained from some source (not specified in the code snippet). Here's the corresponding code snippet:
+
+```python
+replaces['<BLOCKLIGHT>'] = "str(blockLight.get()).lower()"
+```
+
+### DUST
+The dust is a variable obtained from the `ACTIVE` state. Here's the corresponding code snippet:
+
+```python
+replaces['<DUST>'] = "dust.get(ACTIVE)"
+```
+
+### MAPR
+The mapr is a variable converted to a string obtained from some source (not specified in the code snippet). Here's the corresponding code snippet:
+
+```python
+replaces['<MAPR>'] = "str(mapr.get())"
+```
+
+### MAPG
+The mapg is a variable converted to a string obtained from some source (not specified in the code snippet). Here's the corresponding code snippet:
+
+```python
+replaces['<MAPG>'] = "str(mapg.get())"
+```
+
+### MAPB
+The mapb is a variable converted to a string obtained from some source (not specified in the code snippet). Here's the corresponding code snippet:
+
+```python
+replaces['<MAPB>'] = "str(mapb.get())"
+```
