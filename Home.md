@@ -44,7 +44,7 @@ This section dives into the core functionality of TCreator: element creation. Yo
 
 ## Customization Options
 
-In TCreator you can change the four main colors of the application in the [colors](colors.TCtheme) file. Each line represents the color as follows:
+In TCreator you can change the four main colors of the application in the [colors](https://github.com/Darthsae/TCreator/blob/main/TCreator/colors.TCtheme) file. Each line represents the color as follows:
 * mainThemeColor
 * secondaryThemeColor
 * accentColor
